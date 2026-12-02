@@ -2,40 +2,312 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tickabout: collect the UK</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tickabout: collect the UK, place by place</title>
+<meta name="description" content="How much of the UK have you really seen? Tick off 92 historic counties, 123 cathedrals, 76 cities, 31 World Heritage Sites, 96 historic pubs and 47 dog-friendly coaching inns. Free on iPhone.">
+<meta name="theme-color" content="#2340e6">
+<meta name="apple-itunes-app" content="app-id=6841557787">
+<link rel="canonical" href="https://tickabout.app/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<meta name="description" content="Tick off historic counties, cathedrals, cities, World Heritage Sites, Britain's oldest pubs and dog-friendly coaching inns. An iPhone app.">
-<style>
-  body { font: 18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #fff; background: #2340e6; margin: 0; }
-  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 64px; }
-  h1 { font-size: 56px; letter-spacing: 1px; margin: 0; color: #ffe14d; }
-  .tag { font-size: 20px; margin: 4px 0 32px; font-weight: 600; }
-  ul { padding-left: 20px; }
-  li { margin-bottom: 4px; }
-  a { color: #ffe14d; }
-  footer { margin-top: 48px; font-size: 15px; opacity: 0.85; }
-</style>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tickabout.app/">
+<meta property="og:title" content="Tickabout: collect the UK, place by place">
+<meta property="og:description" content="Tick off counties, cathedrals, cities, World Heritage Sites, Britain's oldest pubs and dog-friendly coaching inns. Free on iPhone.">
+<meta property="og:image" content="https://tickabout.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/LeagueGothic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Tickabout","operatingSystem":"iOS","applicationCategory":"TravelApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"url":"https://tickabout.app/","downloadUrl":"https://apps.apple.com/gb/app/tickabout/id6841557787","author":{"@type":"Person","name":"Jonathan Seager"}}
+</script>
 </head>
 <body>
-<main>
-<img src="icon.png" alt="" width="96" height="96" style="border-radius:22px;display:block;margin-bottom:16px">
-<h1>TICKABOUT</h1>
-<p class="tag">Collect the UK, place by place.</p>
-<p>How much of the UK have you really seen? Tickabout turns every trip into a collection, with Darla the dog showing you around.</p>
-<ul>
-  <li>92 historic counties</li>
-  <li>123 cathedrals</li>
-  <li>All 76 UK cities</li>
-  <li>31 World Heritage Sites</li>
-  <li>96 of Britain's oldest pubs</li>
-  <li>47 dog-friendly coaching inns</li>
-</ul>
-<p>Check in where you are, earn badges and coins, dress up your dog buddy, and climb the league tables.</p>
-<p><strong>Coming soon to the App Store for iPhone.</strong></p>
-<footer>
-  <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:hello@tickabout.app">hello@tickabout.app</a>
-</footer>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6" fill="none" stroke="#ff3b2f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></g></symbol>
+    <symbol id="i-cathedral" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5.5 10v9M10 10v9M14 10v9M18.5 10v9M3 20h18"/></g></symbol>
+    <symbol id="i-city" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 20V8l6-3v15M10 20v-9h5v9M15 20V4h5v16M2 20h20"/></g></symbol>
+    <symbol id="i-heritage" viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pub" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 5h10v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/><path d="M15 8.5h2.5a2.5 2.5 0 0 1 0 5H15M5 9h10"/></g></symbol>
+    <symbol id="i-inn" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="1.8"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Tickabout home"><img src="icon.png" alt="" width="40" height="40"><b>TICKABOUT</b></a>
+    <ul class="nav-links">
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#darla">Darla</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a class="btn btn--yellow" href="https://apps.apple.com/gb/app/tickabout/id6841557787">Get the app</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow rise"><span class="pulse" aria-hidden="true"></span>Out now · Free on iPhone</p>
+      <h1 id="hero-title" class="rise" style="--d:.08s">How much of the UK have you <span class="hl">really seen?<svg aria-hidden="true"><use href="#i-tick"/></svg></span></h1>
+      <p class="lede rise" style="--d:.16s">Tickabout turns every trip into a collection. Tick off historic counties, cathedrals, cities, World Heritage Sites, Britain's oldest pubs and dog&#8209;friendly coaching inns, and watch your share of the UK climb.</p>
+      <div class="cta-row rise" style="--d:.24s">
+        <a class="store-btn" href="https://apps.apple.com/gb/app/tickabout/id6841557787"><small>Download on the</small><span>App Store</span></a>
+        <a class="text-link" href="#collections">See the six collections <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="trust rise" style="--d:.32s"><li>No ads</li><li>No tracking</li><li>No account needed</li></ul>
+    </div>
+
+    <div class="phones rise" style="--d:.2s">
+      <figure class="phone phone--back"><img src="assets/shots/04-collections.webp" alt="The Collections screen, showing progress through counties, cathedrals, cities, World Heritage Sites, historic pubs and coaching inns" width="414" height="900" loading="eager"></figure>
+      <figure class="phone phone--front"><img src="assets/shots/01-map.webp" alt="The Tickabout map of the UK, dotted with places to collect" width="414" height="900" loading="eager"></figure>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 140 140"><defs><path id="circ" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#circ">Check in · Double points · Check in · Double points ·</textPath></text></svg>
+        <b>2×</b>
+      </div>
+      <div class="chip" aria-hidden="true">
+        <i><svg><use href="#i-cathedral"/></svg></i>
+        <div><strong>York Minster</strong><span><b class="ok">✓ Checked in</b> · double points</span></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<div class="ticker-zone">
+<div class="wrap peek-anchor"><div class="darla-peek peek-in" style="--d:.5s"><img src="assets/darla.webp" alt="Darla the dog, peeking over the edge" width="900" height="607"></div></div>
+<div class="ticker" aria-label="A few of the places to collect">
+  <div class="ticker-track">
+    <div>
+      <span><svg><use href="#i-tick"/></svg>York Minster</span><span><svg><use href="#i-tick"/></svg>Ye Olde Trip to Jerusalem</span><span><svg><use href="#i-tick"/></svg>Cornwall</span><span><svg><use href="#i-tick"/></svg>The Swan, Grasmere</span><span><svg><use href="#i-tick"/></svg>Giant's Causeway</span><span><svg><use href="#i-tick"/></svg>Durham Cathedral</span><span><svg><use href="#i-tick"/></svg>Bath</span><span><svg><use href="#i-tick"/></svg>Hadrian's Wall</span><span><svg><use href="#i-tick"/></svg>The Eagle, Cambridge</span><span><svg><use href="#i-tick"/></svg>Caithness</span><span><svg><use href="#i-tick"/></svg>St Davids</span><span><svg><use href="#i-tick"/></svg>Stonehenge</span><span><svg><use href="#i-tick"/></svg>The Sheep Heid Inn</span><span><svg><use href="#i-tick"/></svg>Fermanagh</span><span><svg><use href="#i-tick"/></svg>Wrexham</span><span><svg><use href="#i-tick"/></svg>The Swan at Lavenham</span><span><svg><use href="#i-tick"/></svg>Kew Gardens</span><span><svg><use href="#i-tick"/></svg>Anglesey</span>
+    </div>
+    <div aria-hidden="true">
+      <span><svg><use href="#i-tick"/></svg>York Minster</span><span><svg><use href="#i-tick"/></svg>Ye Olde Trip to Jerusalem</span><span><svg><use href="#i-tick"/></svg>Cornwall</span><span><svg><use href="#i-tick"/></svg>The Swan, Grasmere</span><span><svg><use href="#i-tick"/></svg>Giant's Causeway</span><span><svg><use href="#i-tick"/></svg>Durham Cathedral</span><span><svg><use href="#i-tick"/></svg>Bath</span><span><svg><use href="#i-tick"/></svg>Hadrian's Wall</span><span><svg><use href="#i-tick"/></svg>The Eagle, Cambridge</span><span><svg><use href="#i-tick"/></svg>Caithness</span><span><svg><use href="#i-tick"/></svg>St Davids</span><span><svg><use href="#i-tick"/></svg>Stonehenge</span><span><svg><use href="#i-tick"/></svg>The Sheep Heid Inn</span><span><svg><use href="#i-tick"/></svg>Fermanagh</span><span><svg><use href="#i-tick"/></svg>Wrexham</span><span><svg><use href="#i-tick"/></svg>The Swan at Lavenham</span><span><svg><use href="#i-tick"/></svg>Kew Gardens</span><span><svg><use href="#i-tick"/></svg>Anglesey</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<section class="section collections" id="collections" aria-labelledby="col-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal"><p class="eyebrow">The collections</p><h2 id="col-title">Six ways to<br>see the UK</h2></div>
+      <p class="lede reveal" style="--d:.1s">Each collection is checked against public sources, from the Historic County Borders Project to UNESCO's own list. Start with the places you've already been. You'll be surprised how many you can tick off from the sofa.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-top"><span class="num" data-count="92">92</span><span class="icon"><svg><use href="#i-map"/></svg></span></div>
+        <h3>Historic counties</h3>
+        <p>The old counties of England, Scotland, Wales and Northern Ireland, from Cornwall to Caithness.</p>
+        <ul class="examples"><li><svg><use href="#i-tick"/></svg>Yorkshire</li><li><svg><use href="#i-tick"/></svg>Anglesey</li><li><svg><use href="#i-tick"/></svg>Fermanagh</li></ul>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="card-top"><span class="num" data-count="123">123</span><span class="icon"><svg><use href="#i-cathedral"/></svg></span></div>
+        <h3>Cathedrals</h3>
+        <p>Every denomination, from the great medieval minsters to small cathedrals most people walk straight past.</p>
+        <ul class="examples"><li><svg><use href="#i-tick"/></svg>York Minster</li><li><svg><use href="#i-tick"/></svg>Durham</li><li><svg><use href="#i-tick"/></svg>St Davids</li></ul>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <div class="card-top"><span class="num" data-count="76">76</span><span class="icon"><svg><use href="#i-city"/></svg></span></div>
+        <h3>Cities</h3>
+        <p>All of them, including the newest, like Colchester and Wrexham. Some are smaller than you'd think.</p>
+        <ul class="examples"><li><svg><use href="#i-tick"/></svg>Bath</li><li><svg><use href="#i-tick"/></svg>Wells</li><li><svg><use href="#i-tick"/></svg>Armagh</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card-top"><span class="num" data-count="31">31</span><span class="icon"><svg><use href="#i-heritage"/></svg></span></div>
+        <h3>World Heritage Sites</h3>
+        <p>UNESCO's UK list, from Stonehenge to St Kilda, and from Kew to the Giant's Causeway.</p>
+        <ul class="examples"><li><svg><use href="#i-tick"/></svg>Hadrian's Wall</li><li><svg><use href="#i-tick"/></svg>Blenheim Palace</li><li><svg><use href="#i-tick"/></svg>City of Bath</li></ul>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="card-top"><span class="num" data-count="96">96</span><span class="icon"><svg><use href="#i-pub"/></svg></span></div>
+        <h3>Historic pubs</h3>
+        <p>Britain's oldest and most famous pubs, with a story behind every bar. Research has never been so pleasant.</p>
+        <ul class="examples"><li><svg><use href="#i-tick"/></svg>Ye Olde Trip to Jerusalem</li><li><svg><use href="#i-tick"/></svg>The Eagle</li></ul>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <div class="card-top"><span class="num" data-count="47">47</span><span class="icon"><svg><use href="#i-inn"/></svg></span></div>
+        <h3>Coaching inns</h3>
+        <p>Historic coaching inns where your dog is welcome to stay too. Darla has opinions about the beds.</p>
+        <ul class="examples"><li><svg><use href="#i-tick"/></svg>The Swan, Grasmere</li><li><svg><use href="#i-tick"/></svg>The Swan at Lavenham</li></ul>
+      </article>
+    </div>
+
+    <p class="total reveal"><b data-count="465">465</b><span>places across the four nations</span></p>
+  </div>
+</section>
+
+<section class="section how" id="how" aria-labelledby="how-title">
+  <div class="wrap how-grid">
+    <div class="how-visual reveal">
+      <figure class="phone"><img src="assets/shots/03-place.webp" alt="York Minster's page in Tickabout, with Been here and Check in buttons" width="414" height="900" loading="lazy"></figure>
+      <div class="points-pop" aria-hidden="true"><small>Verified</small>Double<br>points</div>
+    </div>
+    <div>
+      <p class="eyebrow reveal" style="color:var(--cobalt)">How it works</p>
+      <h2 id="how-title" class="reveal" style="--d:.06s">Been there?<br>Prove it.</h2>
+      <ol class="steps">
+        <li class="reveal"><h3>Find it</h3><p>Browse the map or the six collections. Every place has its own page, with where it is and a few things worth knowing.</p></li>
+        <li class="reveal" style="--d:.08s"><h3>Been here</h3><p>Already visited? Log it in a tap, any time. It counts towards your collection straight away.</p></li>
+        <li class="reveal" style="--d:.16s"><h3>Check in</h3><p>When you're actually there, check in. Tickabout confirms you're on the spot, and the visit is verified: <span class="hl">double points</span>, coins, and extra "Did you know?" facts.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section progress" aria-labelledby="progress-title">
+  <div class="wrap progress-grid">
+    <div>
+      <div class="reveal"><p class="big-percent"><span data-count="19" data-suffix="%">19%</span></p></div>
+      <h2 id="progress-title" class="big-label reveal" style="--d:.08s">of the UK seen. And counting.</h2>
+      <p class="lede reveal" style="--d:.14s">Every place you collect moves the number. Earn points and coins, watch your map fill in county by county, and find out how much of the UK you've really seen.</p>
+      <div class="features">
+        <div class="feature reveal"><h3>Badges</h3><p>Earn badges as each collection grows, from your first tick to the full set.</p></div>
+        <div class="feature reveal" style="--d:.06s"><h3>League tables</h3><p>Sign in with Apple to see how you rank. Only your league name and verified places are shown.</p></div>
+        <div class="feature reveal" style="--d:.12s"><h3>Invite friends</h3><p>Share your code. When a friend makes their first check-in, you both get coins.</p></div>
+        <div class="feature reveal" style="--d:.18s"><h3>Photos and sharing</h3><p>Add your own photos to each place, then share a progress card with a map of every county you've collected.</p></div>
+      </div>
+    </div>
+    <figure class="phone reveal" style="--d:.1s"><img src="assets/shots/05-me.webp" alt="The Me screen: 19% of the UK seen, with points, places, verified visits and a dog buddy called Biscuit" width="414" height="900" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="section darla" id="darla" aria-labelledby="darla-title">
+  <div class="wrap">
+    <div class="darla-grid">
+      <div>
+        <p class="eyebrow reveal">Your guide</p>
+        <h2 id="darla-title" class="reveal" style="--d:.06s">Meet Darla.<br>Then pick<br>your buddy.</h2>
+        <p class="lede reveal" style="--d:.12s">Darla shows you around and gives you tips as you go. Then choose a dog buddy of your own from 13 breeds, give it a name, and spend the coins you earn dressing it up for the beach, the Highlands or a rainy day.</p>
+      </div>
+      <div class="bubble-wrap reveal" style="--d:.1s">
+        <p class="bubble">You've got <b>62 visits</b> to verify. Check in next time you're there for double points and extra facts.</p>
+        <img class="darla-big" src="assets/darla.webp" alt="Darla, a brown and white spaniel with big eyes, resting her paws on the edge" width="900" height="607" loading="lazy">
+      </div>
+    </div>
+
+    <div class="parade-wrap">
+      <div class="parade reveal">
+        <figure><img src="assets/buddies/corgi-highland.webp" alt="A corgi in a flat cap and waxed jacket" width="300" height="565" loading="lazy"><figcaption>Corgi, country walk</figcaption></figure>
+        <figure><img src="assets/buddies/beagle-beach.webp" alt="A beagle in sunglasses and a Hawaiian shirt" width="300" height="565" loading="lazy"><figcaption>Beagle, beach day</figcaption></figure>
+        <figure><img src="assets/buddies/frenchie-rainy.webp" alt="A French bulldog in a yellow raincoat and sou'wester" width="300" height="565" loading="lazy"><figcaption>Frenchie, rainy day</figcaption></figure>
+        <figure><img src="assets/buddies/labrador-festive.webp" alt="A labrador in a Christmas jumper and Santa hat" width="300" height="565" loading="lazy"><figcaption>Labrador, festive</figcaption></figure>
+        <figure><img src="assets/buddies/dachshund-hoodie.webp" alt="A dachshund in a hoodie" width="300" height="565" loading="lazy"><figcaption>Dachshund, hoodie</figcaption></figure>
+        <figure><img src="assets/buddies/westie-highland.webp" alt="A westie dressed for the Highlands" width="300" height="565" loading="lazy"><figcaption>Westie, Highlands</figcaption></figure>
+        <figure><img src="assets/buddies/shihtzu-beach.webp" alt="A shih tzu dressed for the beach" width="300" height="565" loading="lazy"><figcaption>Shih Tzu, beach day</figcaption></figure>
+        <figure><img src="assets/buddies/staffie-matchday.webp" alt="A Staffordshire bull terrier dressed for match day" width="300" height="565" loading="lazy"><figcaption>Staffie, match day</figcaption></figure>
+      </div>
+      <p class="parade-note reveal"><b>13 breeds.</b> One of them is yours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section near" aria-labelledby="near-title">
+  <div class="wrap near-grid">
+    <div>
+      <p class="eyebrow reveal">Near me</p>
+      <h2 id="near-title" class="reveal" style="--d:.06s">There's always<br>one more nearby.</h2>
+      <p class="lede reveal" style="--d:.12s">The radar shows the closest places you haven't collected yet. Turn on Nearby alerts and Tickabout gives you a nudge when you cross into a new county or pass somewhere new. They're off unless you switch them on, and your location never leaves your phone.</p>
+      <div class="notif reveal" style="--d:.2s" aria-label="Example notification">
+        <img src="icon.png" alt="" width="40" height="40">
+        <div style="flex:1"><div class="meta"><span>Tickabout</span><span>now</span></div><strong>Welcome to Westmorland</strong><p>You've crossed into Westmorland, a county you haven't collected yet. Tap to check in.</p></div>
+      </div>
+    </div>
+    <div class="radar reveal" style="--d:.1s" role="img" aria-label="A radar showing nearby places you haven't collected">
+      <div class="sweep"></div>
+      <div class="me-dot"></div>
+      <div class="blip" style="left:62%;top:34%;animation-delay:.7s"><span>The Swan</span></div>
+      <div class="blip" style="left:28%;top:60%;animation-delay:3.4s"><span>Westmorland</span></div>
+      <div class="blip" style="left:70%;top:74%;animation-delay:2.1s"><span>Carlisle Cathedral</span></div>
+      <div class="blip" style="left:36%;top:22%;animation-delay:4.3s"><span>Hadrian's Wall</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section private" aria-labelledby="private-title">
+  <div class="wrap">
+    <h2 id="private-title" class="reveal"><span>No ads.</span><span>No tracking.</span><span>No account needed.</span></h2>
+    <p class="lede reveal" style="--d:.1s">Your visits and photos stay on your iPhone. Signing in with Apple is only for the league tables, and Tickabout never asks for your email address. This website doesn't track you either.</p>
+    <a class="text-link reveal" style="--d:.16s" href="privacy.html">Read the privacy policy <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-title">
+  <div class="wrap">
+    <h2 id="final-title" class="reveal">The UK is <em>waiting.</em></h2>
+    <p class="lede reveal" style="--d:.08s">Free on iPhone. Start with the places you've already been, and see how far you've got.</p>
+    <div class="reveal" style="--d:.16s"><a class="store-btn" href="https://apps.apple.com/gb/app/tickabout/id6841557787"><small>Download on the</small><span>App Store</span></a></div>
+    <div class="darla-peek reveal" style="--d:.2s"><img src="assets/darla.webp" alt="" width="900" height="607" loading="lazy"></div>
+  </div>
+  <div class="ledge" aria-hidden="true"></div>
+</section>
+
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40"><b>TICKABOUT</b></a>
+      <nav aria-label="Footer"><ul>
+        <li><a href="https://apps.apple.com/gb/app/tickabout/id6841557787">App Store</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="mailto:hello@tickabout.app">hello@tickabout.app</a></li>
+      </ul></nav>
+    </div>
+    <p class="small">© <span id="year">2026</span> Jonathan Seager. Made in Plymouth. Place data from the Historic County Borders Project, Wikidata, OpenStreetMap, gov.uk and UNESCO. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const nav = document.querySelector('.nav');
+  const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 20);
+  onScroll();
+  addEventListener('scroll', onScroll, { passive: true });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const count = el => {
+    if (el.dataset.done) return;
+    el.dataset.done = '1';
+    const to = +el.dataset.count, suffix = el.dataset.suffix || '';
+    if (reduce) { el.textContent = to + suffix; return; }
+    const start = performance.now(), dur = 1500;
+    const step = now => {
+      const p = Math.min(1, (now - start) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * e) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+    return;
+  }
+  const io = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    el.classList.add('in');
+    if (el.matches('[data-count]')) count(el);
+    el.querySelectorAll('[data-count]').forEach(count);
+    io.unobserve(el);
+  }), { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+</script>
 </body>
 </html>
